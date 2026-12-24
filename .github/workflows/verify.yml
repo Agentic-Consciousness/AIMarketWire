@@ -12,7 +12,7 @@ name: Verify
 # GitHub-hosted runner, which is destroyed after the job.
 #
 # The previous job ran in node:22-bookworm on the personal runner pool. That image
-# supplied Node 22, git, and Corepack. ubuntu-latest does not pin Node 22.23.4
+# supplied Node 22, git, and Corepack. ubuntu-latest does not pin Node 22.24.0
 # (.nvmrc), so setup-node installs it before .github/scripts/verify.sh enables
 # Corepack and pnpm.
 on:
